@@ -853,9 +853,9 @@ end;
 
 **ScalesComponent** распространяется по лицензии MIT. Используйте свободно в коммерческих и некоммерческих проектах.
 
-**Автор**: [Ваше имя/компания]  
-**Email**: [your@email.com]  
-**GitHub**: [https://github.com/yourusername/scales-component](https://github.com/yourusername/scales-component)
+**Автор**: cripp09 
+**Email**: support@markpro-editor.ru 
+**GitHub**: [https://github.com/cripp09/ScalesComponent](https://github.com/cripp09/ScalesComponent)
 
 ---
 

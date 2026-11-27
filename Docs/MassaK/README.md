@@ -332,7 +332,7 @@ ser.close()
 
 ### Библиотека ScalesComponent
 - 💻 [GitHub репозиторий](https://github.com/cripp09/ScalesComponent)
-- 📚 [Полная документация библиотеки](../../../Docs/API.md)
+- 📚 [Полная документация библиотеки](../API.md)
 
 ### Драйверы и утилиты
 - [Prolific USB-to-Serial драйвер](https://internet-lab.ru/usb2_0_rs232_com)
