@@ -87,7 +87,7 @@
     <None Include="Docs\_templates\terminal-template.md" />
     <None Include="CONTRIBUTING.md" />
     <None Include="Examples\1C\README.md" />
-    <None Include="Examples\1C\ScalesComponent.epf" />
+    <None Include="Examples\1C\ScalesConnector.epf" />
     <None Include="Examples\CSharp\ConsoleApp\README.md" />
     <None Include="Examples\CSharp\ConsoleApp\ScalesComponent.Examples.ConsoleApp.csproj" />
     <None Include="Examples\Python\README.md" />
